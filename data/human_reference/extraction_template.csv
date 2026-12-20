@@ -1,0 +1,49 @@
+appraisal_id,split,reviewer_id,field_id,field_name,status,value,source_locator,evidence_note,review_flag
+TA875,development,,F01,Medicine and indication,pending,,,,unreviewed
+TA875,development,,F02,Target population,pending,,,,unreviewed
+TA875,development,,F03,Comparator,pending,,,,unreviewed
+TA875,development,,F04,Key clinical evidence,pending,,,,unreviewed
+TA875,development,,F05,Economic model type,pending,,,,unreviewed
+TA875,development,,F06,Time horizon,pending,,,,unreviewed
+TA875,development,,F07,ICER,pending,,,,unreviewed
+TA875,development,,F08,Main clinical uncertainties,pending,,,,unreviewed
+TA875,development,,F09,Main economic uncertainties,pending,,,,unreviewed
+TA875,development,,F10,Recommendation status,pending,,,,unreviewed
+TA875,development,,F11,Reimbursement restrictions,pending,,,,unreviewed
+TA875,development,,F12,Commercial arrangement,pending,,,,unreviewed
+TA664,holdout,,F01,Medicine and indication,pending,,,,unreviewed
+TA664,holdout,,F02,Target population,pending,,,,unreviewed
+TA664,holdout,,F03,Comparator,pending,,,,unreviewed
+TA664,holdout,,F04,Key clinical evidence,pending,,,,unreviewed
+TA664,holdout,,F05,Economic model type,pending,,,,unreviewed
+TA664,holdout,,F06,Time horizon,pending,,,,unreviewed
+TA664,holdout,,F07,ICER,pending,,,,unreviewed
+TA664,holdout,,F08,Main clinical uncertainties,pending,,,,unreviewed
+TA664,holdout,,F09,Main economic uncertainties,pending,,,,unreviewed
+TA664,holdout,,F10,Recommendation status,pending,,,,unreviewed
+TA664,holdout,,F11,Reimbursement restrictions,pending,,,,unreviewed
+TA664,holdout,,F12,Commercial arrangement,pending,,,,unreviewed
+TA1026,holdout,,F01,Medicine and indication,pending,,,,unreviewed
+TA1026,holdout,,F02,Target population,pending,,,,unreviewed
+TA1026,holdout,,F03,Comparator,pending,,,,unreviewed
+TA1026,holdout,,F04,Key clinical evidence,pending,,,,unreviewed
+TA1026,holdout,,F05,Economic model type,pending,,,,unreviewed
+TA1026,holdout,,F06,Time horizon,pending,,,,unreviewed
+TA1026,holdout,,F07,ICER,pending,,,,unreviewed
+TA1026,holdout,,F08,Main clinical uncertainties,pending,,,,unreviewed
+TA1026,holdout,,F09,Main economic uncertainties,pending,,,,unreviewed
+TA1026,holdout,,F10,Recommendation status,pending,,,,unreviewed
+TA1026,holdout,,F11,Reimbursement restrictions,pending,,,,unreviewed
+TA1026,holdout,,F12,Commercial arrangement,pending,,,,unreviewed
+TA924,holdout,,F01,Medicine and indication,pending,,,,unreviewed
+TA924,holdout,,F02,Target population,pending,,,,unreviewed
+TA924,holdout,,F03,Comparator,pending,,,,unreviewed
+TA924,holdout,,F04,Key clinical evidence,pending,,,,unreviewed
+TA924,holdout,,F05,Economic model type,pending,,,,unreviewed
+TA924,holdout,,F06,Time horizon,pending,,,,unreviewed
+TA924,holdout,,F07,ICER,pending,,,,unreviewed
+TA924,holdout,,F08,Main clinical uncertainties,pending,,,,unreviewed
+TA924,holdout,,F09,Main economic uncertainties,pending,,,,unreviewed
+TA924,holdout,,F10,Recommendation status,pending,,,,unreviewed
+TA924,holdout,,F11,Reimbursement restrictions,pending,,,,unreviewed
+TA924,holdout,,F12,Commercial arrangement,pending,,,,unreviewed
