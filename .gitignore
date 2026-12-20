@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+data/human_reference/reviewer_*.csv
+data/human_reference/adjudicated*.csv
+results/*
+!results/.gitkeep
+*.bak
+.accessiq-backups/
+.DS_Store
