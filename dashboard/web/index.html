@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AccessIQ | HTA Intelligence</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <header class="brand"><div class="brandmark"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M4 24L13 6L19 18L24 9" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 24h19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="9" r="3" fill="currentColor"/></svg></div><div><b>Access<span>IQ</span></b><small>HTA INTELLIGENCE</small></div></header>
+  <div class="navlabel">WORKSPACE</div>
+  <nav aria-label="Main navigation">
+    <button class="nav active" data-page="overview"><span class="navicon">▥</span> Overview</button>
+    <button class="nav" data-page="explorer"><span class="navicon">⌕</span> Evidence explorer</button>
+    <button class="nav" data-page="compare"><span class="navicon">⇄</span> Competitor comparison</button>
+    <button class="nav" data-page="review"><span class="navicon">✓</span> Validation</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="pill online">Local workspace</div><p>Research prototype<br>Version 0.7</p><div class="person"><div class="avatar">AE</div><div><b>Aya Elatta</b><small>Project lead</small></div></div></div>
+</aside>
+<main class="main">
+  <header class="top"><div class="breadcrumb">AccessIQ <span>/</span> <b id="crumb">Overview</b></div><div class="topright"><span class="pill" id="ai-badge">Checking AI connection…</span><button class="secondary compact" id="refresh">Refresh</button></div></header>
+  <div id="global-message" role="status" aria-live="polite"></div>
+  <div id="content" aria-live="polite"></div>
+  <footer class="footer">AccessIQ · Research prototype · Outputs require human verification. Not for clinical decisions.</footer>
+</main>
+</div>
+<script src="/app.js" defer></script>
+</body></html>
